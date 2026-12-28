@@ -1,0 +1,23 @@
+{
+  "name": "playwright_learning",
+  "version": "1.0.0",
+  "description": "Learning and implementation of Playwright",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meghaVineeth/playwright_learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/meghaVineeth/playwright_learning/issues"
+  },
+  "homepage": "https://github.com/meghaVineeth/playwright_learning#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
